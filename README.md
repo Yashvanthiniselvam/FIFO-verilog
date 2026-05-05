@@ -1,2 +1,21 @@
-# FIFO-verilog
-Verilog implementation of an 8-bit synchronous FIFO with full, empty, half-full, almost-full and almost-empty flags
+# FIFO Design using Verilog
+
+## Overview
+
+This project implements an 8-bit synchronous FIFO.
+
+## Features
+
+* Full and Empty flags
+* Half Full
+* Almost Full / Almost Empty
+* Simultaneous Read/Write
+
+## Tools Used
+
+* EDA Playground
+* Xcelium Simulator
+
+## Result
+
+FIFO works correctly and verified using waveform.
