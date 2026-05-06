@@ -15,7 +15,7 @@ module tb;
       begin
         @(posedge clk);
         wr_en=1;
-        #2 d_in=$random%256;
+        d_in=$random%256;
       end
     @(posedge clk);
     wr_en=0;
